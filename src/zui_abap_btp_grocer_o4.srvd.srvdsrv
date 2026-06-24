@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_ABAP_BTP_GROCER'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_ABAP_BTP_GROCER'
+  }
+}
+define service ZUI_ABAP_BTP_GROCER_O4 provider contracts odata_v4_ui {
+  expose ZC_ABAP_BTP_GROCER as GROCERY;
+}

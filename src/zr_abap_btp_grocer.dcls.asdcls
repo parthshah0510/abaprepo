@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_ABAP_BTP_GROCER'
+@MappingRole: true
+define role ZR_ABAP_BTP_GROCER {
+  grant select on ZR_ABAP_BTP_GROCER
+  where TRUE;
+}

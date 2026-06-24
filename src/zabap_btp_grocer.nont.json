@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZABAP_BTP_GROCER",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZABAP_BTP_GROCER",
+  "sapObjectType": "ZABAP_BTP_GROCER",
+  "rootNode": true
+}

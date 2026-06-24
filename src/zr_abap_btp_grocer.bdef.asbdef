@@ -1,0 +1,58 @@
+managed implementation in class ZBP_R_ABAP_BTP_GROCER unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_ABAP_BTP_GROCER alias Grocery
+persistent table ZABAP_BTP_GROCER
+extensible
+draft table ZABAP_BTP_GRCR_D
+etag master Locallastchanged
+lock master total etag Lastchangedat
+authorization master( global )
+{
+  field ( readonly )
+   ID,
+   Createdby,
+   Createdat,
+   Lastchangedby,
+   Lastchangedat,
+   Locallastchanged;
+
+   action checkExpirationDate result[1] $self;
+
+  field ( numbering : managed )
+   ID;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZABAP_BTP_GROCER corresponding extensible
+  {
+    ID = ID;
+    Product = PRODUCT;
+    Category = CATEGORY;
+    Brand = BRAND;
+    Price = PRICE;
+    Currency = CURRENCY;
+    Quantity = QUANTITY;
+    Purchasedate = PURCHASEDATE;
+    Expirationdate = EXPIRATIONDATE;
+    Expired = EXPIRED;
+    Rating = RATING;
+    Note = NOTE;
+    Createdby = CREATEDBY;
+    Createdat = CREATEDAT;
+    Lastchangedby = LASTCHANGEDBY;
+    Lastchangedat = LASTCHANGEDAT;
+    Locallastchanged = LOCALLASTCHANGED;
+  }
+
+}

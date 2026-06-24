@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_ABAP_BTP_GROCER'
+@MappingRole: true
+define role ZC_ABAP_BTP_GROCER {
+  grant select on ZC_ABAP_BTP_GROCER
+  where INHERITING CONDITIONS FROM ENTITY ZR_ABAP_BTP_GROCER REPLACING { ROOT WITH _BaseEntity };
+}
